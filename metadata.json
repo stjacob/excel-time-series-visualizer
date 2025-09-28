@@ -1,0 +1,5 @@
+{
+  "name": "Excel Time Series Visualizer",
+  "description": "Upload an Excel file, select date, dimension, and metric columns to generate a multi-line time series chart for trend analysis.",
+  "requestFramePermissions": []
+}
